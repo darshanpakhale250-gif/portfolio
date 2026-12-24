@@ -4,17 +4,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Darshan's Portfolio</title>
+  <title>Darshan K. Pakhale | Software &amp; Machine Learning</title>
+  <meta name="description" content="Computer engineering student in Pune building software for loan eligibility, fraud detection and personal knowledge search. Explore my projects and résumé.">
+  <meta name="author" content="Darshan K. Pakhale">
+  <meta property="og:title" content="Darshan K. Pakhale | Software &amp; Machine Learning">
+  <meta property="og:description" content="Explore Loan Eligibility Engine, GraphSentinel and Sutra. Open to internships in software, AI and fintech.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ac93f8">
   <link rel="icon" type="image/png" href="public/assets/image.png">
-  <meta name="description"
-    content="Portfolio of Darshan K. Pakhale, a 3rd-year Computer Engineering student at PVGCOET Pune with expertise in MERN Stack, AI/ML, Data Analytics. [MISSION] - To Build Cool Things." />
-  <meta name="keywords"
-    content="Darshan Pakhale, portfolio, computer engineering, MERN stack, machine learning, AI, full stack developer, PVGCOET, Pune" />
-  <meta name="author" content="Darshan K. Pakhale" />
-  <meta property="og:title" content="Darshan K. Pakhale — Portfolio" />
-  <meta property="og:description"
-    content="Full-Stack & ML Engineer. MERN Stack · AI/ML · Data Analytics. PVGCOET Pune. [MISSION] - To Build Cool Things." />
-  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -23,42 +20,19 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 
-<body class="loading">
-
-  <!-- ============================================================
-       LOADER / INTRO SCREEN
-  ============================================================ -->
-  <div id="loader" role="status" aria-label="Loading portfolio" aria-live="polite">
-    <div class="loader-card">
-      <div class="loader-titlebar">
-        <div class="loader-dots" aria-hidden="true">
-          <span class="loader-dot r"></span>
-          <span class="loader-dot y"></span>
-          <span class="loader-dot g"></span>
-        </div>
-        <span class="loader-title-text">PORTFOLIO — boot sequence</span>
-        <span class="loader-title-text" id="loader-clock">00:00:00</span>
-      </div>
-      <div class="loader-body" id="loader-body">
-        <!-- Lines injected by JS -->
-      </div>
-    </div>
-    <button class="loader-skip" id="loader-skip" aria-label="Skip intro animation">skip →</button>
-  </div>
-
-  <!-- ============================================================
-       NAVBAR
-  ============================================================ -->
+<body>
+  <a href="#projects" class="skip">Skip to projects</a>
   <nav id="navbar" role="navigation" aria-label="Main Navigation">
     <div class="nav-inner">
-      <span class="nav-brand">PORTFOLIO</span>
-      <ul class="nav-links" role="list">
+      <a class="nav-brand" href="#hero" aria-label="Portfolio home"><span aria-hidden="true">&gt;_</span> Portfolio</a>
+      <button id="menu" aria-controls="nav-list" aria-expanded="false">Menu</button>
+      <ul id="nav-list" class="nav-links" role="list">
         <li><a href="#projects" id="nav-projects">PROJECTS</a></li>
         <li><a href="#skills" id="nav-skills">SKILLS</a></li>
         <li><a href="#education" id="nav-education">EDUCATION</a></li>
-        <li><a href="#extras" id="nav-extras">EXTRAS</a></li>
+        <li><a href="#extras" id="nav-extras">AWARDS</a></li>
       </ul>
-      <button class="nav-contact-btn" id="nav-contact-open" aria-label="Open Contact Modal">CONTACT</button>
+      <button class="nav-contact-btn" id="nav-contact-open" aria-label="Open Contact Modal">Contact ↗</button>
       <div class="nav-date" id="live-date" aria-live="polite">
         <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
           <rect x="3" y="4" width="18" height="18" rx="2" />
@@ -71,49 +45,32 @@
     </div>
   </nav>
 
-  <!-- ============================================================
-       HERO SECTION
-  ============================================================ -->
+  
+  <main>
   <section id="hero" aria-label="Introduction">
-
-    <!-- Left — Profile Card -->
-    <div class="hero-left reveal">
-      <div class="avatar-wrap" aria-label="Darshan K. Pakhale profile photo">
-        <img src="public/assets/darshan-profile.png" alt="Darshan K. Pakhale" class="avatar-img" />
-      </div>
-
-      <h1 class="hero-name">DARSHAN K. PAKHALE</h1>
-
-      <span class="hero-role-tag">ML & Data Science Engineer()</span>
-
-      <div class="hero-divider"></div>
-
-      <div class="hero-meta">
-        <div class="meta-item">
-          <span class="meta-badge location">[LOCATION]</span>
-          <span>PUNE, MAHARASHTRA</span>
-        </div>
-        <div class="meta-item">
-          <span class="meta-badge status">[STATUS]</span>
-          <span>3RD YEAR B.E. STUDENT</span>
-        </div>
-        <div class="meta-item">
-          <span class="meta-badge mission">[MISSION]</span>
-          <span>To Build Cool Things</span>
-        </div>
-      </div>
-
-      <div class="hero-divider"></div>
-
+    <aside class="hero-left">
+      <button id="portrait" class="photo" aria-label="Open Darshan’s contact card" aria-haspopup="dialog" title="Open my contact card">
+        <span class="avatar-wrap">
+          <span aria-hidden="true">DP</span>
+          <img src="public/assets/darshu.svg" alt="Darshan K. Pakhale" width="1254" height="1254" class="avatar-img" fetchpriority="high">
+        </span>
+        <svg viewBox="0 0 64 64" class="spark" aria-hidden="true"><path d="M31 3C29 23 24 28 3 31Q29 34 31 61Q36 35 61 31Q35 27 31 3Z" fill="#ff9fac" stroke="black" stroke-width="3.5" stroke-linejoin="round"/></svg>
+        <svg class="portrait-pointer" width="52" height="54" viewBox="0 0 52 54" aria-hidden="true">
+          <path d="M36 6 5 31l15 1 3 16 7-2-3-16 14-2Z" fill="black" stroke="black" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M34 3 3 28l15 1 3 16 7-2-3-16 14-2Z" fill="#86c8ff" stroke="black" stroke-width="3.3" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <h1 class="hero-name">Darshan K. Pakhale</h1>
+      <span class="hero-role-tag">Software + Machine Learning</span>
+      <dl class="hero-meta">
+        <div class="meta-item"><dt class="meta-badge location">BASE</dt><dd>Pune, India</dd></div>
+        <div class="meta-item"><dt class="meta-badge status">STUDY</dt><dd>Computer Engineering</dd></div>
+        <div class="meta-item"><dt class="meta-badge mission">YEAR</dt><dd>3rd year · PVGCOET</dd></div>
+      </dl>
       <div class="hero-buttons">
-        <a href="#projects" class="btn btn-green" id="hero-view-projects">
-          ↓ VIEW PROJECTS
-        </a>
-        <button class="btn btn-coral" id="hero-contact-open" aria-label="Open Contact">
-          ✉ CONTACT ME
-        </button>
+        <a href="#projects" class="btn btn-green" id="hero-view-projects">View projects <span>↓</span></a>
+        <a href="https://drive.google.com/file/d/1emDZKSeCI3F8bujL_K2pE7l3IRyCpIUK/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-white" id="social-resume">View résumé <span>↗</span></a>
       </div>
-
       <div class="hero-socials">
         <a href="mailto:darshanpakhale06@gmail.com" class="social-icon" id="social-email" aria-label="Email Darshan"
           title="Email">
@@ -137,276 +94,142 @@
               d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
           </svg>
         </a>
-        <a href="https://drive.google.com/file/d/16lkWd071LZNb3TXfqXyD3W2gqdjqC1wS/view?usp=sharing" target="_blank"
-          rel="noopener noreferrer" class="social-icon" id="social-resume" aria-label="Resume" title="Resume">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-            <polyline points="14 2 14 8 20 8" />
-            <line x1="16" y1="13" x2="8" y2="13" />
-            <line x1="16" y1="17" x2="8" y2="17" />
-            <polyline points="10 9 9 9 8 9" />
-          </svg>
-        </a>
       </div>
-    </div>
-
-    <!-- Right Column -->
+    </aside>
     <div class="hero-right">
-
-      <!-- Intro Card -->
-      <div class="intro-card reveal reveal-delay-1">
-        <p class="intro-greeting"><strong><em>Hi people!</em></strong></p>
-        <p class="intro-body">
-          I'm Darshan , a builder who likes turning <strong>“what if?” into “let's build it.”</strong>
-          I'm strongest in <strong>Machine Learning, Data Science, and SQL</strong>, while exploring
-          frontend and full-stack development through hands-on projects. I like researching problems,
-          experimenting with ideas, and using AI as a tool to build things beyond what I already know.
-        </p>
-        <div class="intro-highlight">
-          🚀 &nbsp;Open to internships, collaborations &amp; interesting projects
-        </div>
+      <div class="intro-card">
+        <p class="availability"><span></span>Open to internships</p>
+        <h2 class="intro-greeting">Hi, I’m <em>Darshan.</em></h2>
+        <p class="intro-body">I build software to <a href="#loan">match borrowers with loans</a>, <a href="#graphsentinel">spot fraud rings</a> and <a href="#sutra">search personal notes</a>. I’m interested in how startups use data to decide what to build next.</p>
+        <a class="win" href="#graphsentinel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4H18V9C18 18 6 18 6 9ZM6 6H2Q2 12 7 12M18 6H22Q22 12 17 12M12 16V21M8 21H16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>3rd place · IIIT Pune Hackathon</span><b>↘</b></a>
+        <button id="palette" class="burst" title="Switch colors" aria-label="Switch colors"><svg viewBox="0 0 90 90" aria-hidden="true"><path d="M45 2L53 28L78 12L62 37L88 45L62 53L78 78L53 62L45 88L37 62L12 78L28 53L2 45L28 37L12 12L37 28Z" fill="#fff8e8" stroke="#111" stroke-width="3" stroke-linejoin="round"/><path d="M37 39V44M52 39V44M38 50Q45 59 52 50" stroke="#111" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg></button>
       </div>
-
-
-      <!-- Interactive Terminal -->
-      <div class="terminal reveal reveal-delay-2" role="region" aria-label="Interactive Terminal">
+      <div class="terminal" role="region" aria-label="Interactive terminal">
         <div class="terminal-titlebar">
-          <div class="terminal-dots" aria-hidden="true">
-            <span class="terminal-dot dot-red"></span>
-            <span class="terminal-dot dot-yellow"></span>
-            <span class="terminal-dot dot-green"></span>
-          </div>
-          <span class="terminal-title">PORTFOLIO OS v1.0.0 — darshan@pvgcoet:~$</span>
-          <span></span>
+          <div class="terminal-dots" aria-hidden="true"><span class="terminal-dot dot-red"></span><span class="terminal-dot dot-yellow"></span><span class="terminal-dot dot-green"></span></div>
+          <span class="terminal-title">darshan@pvgcoet ~ portfolio.sh</span>
         </div>
         <div class="terminal-body">
-          <div class="terminal-output" id="terminal-output" aria-live="polite">
-            <div><span class="t-green">PortfolioOS v1.0.0 (tty1)</span></div>
-            <div><span class="t-dim">Type </span><span class="t-yellow">"help"</span><span class="t-dim"> to see
-                available commands.</span></div>
-            <div>&nbsp;</div>
-          </div>
-          <div class="terminal-input-row">
-            <span class="terminal-prompt-label">darshan@pvgcoet:~$&nbsp;</span>
-            <input type="text" class="terminal-input" id="terminal-input" autocomplete="off" spellcheck="false"
-              aria-label="Terminal command input" placeholder="type a command..." />
+          <div class="terminal-output" id="terminal-output" role="log" aria-label="Terminal output" tabindex="0" aria-live="polite"></div>
+          <form class="terminal-input-row" id="command-form">
+            <label class="terminal-prompt-label" for="terminal-input">darshan:~$</label>
+            <input type="text" class="terminal-input" id="terminal-input" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="120" aria-label="Terminal command" placeholder="type help" enterkeyhint="go">
+            <button aria-label="Run command" class="run" type="submit">↵</button>
+          </form>
+          <div class="shortcuts" aria-label="Quick commands">
+            <button>help</button><button>projects</button><button>skills</button><button>resume</button><button>contact</button><button>theme</button>
           </div>
         </div>
       </div>
-
     </div>
   </section>
-
-  <!-- ============================================================
-       PROJECTS SECTION
-  ============================================================ -->
-  <section id="projects" aria-label="Projects">
-    <div class="projects-inner">
-      <div class="section-title-pill reveal">PROJECTS</div>
-
-      <div class="projects-grid">
-
-        <!-- GraphSentinel — Featured, spans 2 cols -->
-        <article class="project-card wide reveal reveal-delay-1" aria-label="GraphSentinel Project">
-          <div class="project-card-header card-header-green"></div>
-          <div class="project-card-body">
-            <div class="project-card-top">
-              <h2 class="project-name">GraphSentinel</h2>
-              <div class="project-links">
-                <a href="https://webapp-graph-sentinel.vercel.app/" class="project-link-btn live-btn"
-                  id="graphsentinel-live" target="_blank" rel="noopener noreferrer" aria-label="GraphSentinel Live Demo"
-                  title="Live Demo">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                    <polyline points="15 3 21 3 21 9" />
-                    <line x1="10" y1="14" x2="21" y2="3" />
-                  </svg>
-                </a>
-                <a href="https://github.com/rahulkate173/Webapp-graphSentinel" class="project-link-btn"
-                  id="graphsentinel-github" target="_blank" rel="noopener noreferrer" aria-label="GraphSentinel GitHub"
-                  title="GitHub">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <span class="featured-badge">FEATURED</span>
-            <div class="project-tags">
-              <span class="tag">Graph Neural Networks</span>
-              <span class="tag">Python</span>
-              <span class="tag">FastAPI</span>
-              <span class="tag">React.js</span>
-              <span class="tag">MongoDB</span>
-              <span class="tag">Socket.IO</span>
-            </div>
-            <div class="project-divider"></div>
-            <div class="project-desc">
-              <ul>
-                <li>Full-stack financial fraud detection platform using GNNs to uncover coordinated fraud rings by
-                  analyzing account relationships — catching patterns that rule-based systems miss.</li>
-                <li>Real-time analytics dashboard with suspicion scores, cloud-based CSV ingestion pipeline, background
-                  ML inference with live progress tracking, and automated Suspicious Activity Report (SAR) generation.
-                </li>
-                <li>API key system for third-party integration and secure authentication with HTTP-only cookies.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- Sutra — Featured -->
-        <article class="project-card reveal reveal-delay-2" aria-label="Sutra Project">
-          <div class="project-card-header card-header-lavender"></div>
-          <div class="project-card-body">
-            <div class="project-card-top">
-              <h2 class="project-name">Sutra</h2>
-              <div class="project-links">
-                <a href="https://sutra-three.vercel.app/" class="project-link-btn live-btn" id="sutra-live"
-                  target="_blank" rel="noopener noreferrer" aria-label="Sutra Live Demo" title="Live Demo">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                    <polyline points="15 3 21 3 21 9" />
-                    <line x1="10" y1="14" x2="21" y2="3" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <span class="featured-badge">FEATURED</span>
-            <div class="project-tags">
-              <span class="tag">Next.js</span>
-              <span class="tag">MongoDB</span>
-              <span class="tag">RAG</span>
-              <span class="tag">NextAuth</span>
-              <span class="tag">Chrome Extension</span>
-            </div>
-            <div class="project-divider"></div>
-            <div class="project-desc">
-              <ul>
-                <li>Knowledge management web app to capture, organize, and retrieve information efficiently — built on
-                  Next.js with an interactive knowledge graph to visualize note connections.</li>
-                <li>RAG-based "Ask AI" for natural-language querying of saved knowledge, Chrome extension for in-browser
-                  capture, and a guided onboarding flow.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- ScholarArth — Featured -->
-        <article class="project-card reveal reveal-delay-3" aria-label="ScholarArth Project">
-          <div class="project-card-header card-header-cyan"></div>
-          <div class="project-card-body">
-            <div class="project-card-top">
-              <h2 class="project-name">ScholarArth</h2>
-              <div class="project-links">
-                <a href="#" class="project-link-btn live-btn" id="scholarath-live" target="_blank"
-                  rel="noopener noreferrer" aria-label="ScholarArth Live Demo" title="Live Demo">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                    <polyline points="15 3 21 3 21 9" />
-                    <line x1="10" y1="14" x2="21" y2="3" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <span class="featured-badge">FEATURED</span>
-            <div class="project-tags">
-              <span class="tag">Next.js</span>
-              <span class="tag">Supabase</span>
-              <span class="tag">Firecrawl API</span>
-              <span class="tag">PostgreSQL</span>
-            </div>
-            <div class="project-divider"></div>
-            <div class="project-desc">
-              <ul>
-                <li>Scholarship discovery platform for Indian students — aggregates fragmented scholarship data via
-                  Firecrawl API and surfaces opportunities relevant to each student's profile.</li>
-                <li>Resolved production issues in authentication reliability, data persistence, and third-party API
-                  integration to keep the platform stable at scale.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- Credit Score Prediction -->
-        <article class="project-card reveal reveal-delay-4" aria-label="Credit Score Prediction Project">
-          <div class="project-card-header card-header-coral"></div>
-          <div class="project-card-body">
-            <div class="project-card-top">
-              <h2 class="project-name">Credit Score Prediction</h2>
-              <div class="project-links">
-                <a href="#" class="project-link-btn" id="credit-github" target="_blank" rel="noopener noreferrer"
-                  aria-label="Credit Score Prediction GitHub" title="GitHub">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Scikit-Learn</span>
-              <span class="tag">Logistic Regression</span>
-              <span class="tag">Decision Tree</span>
-              <span class="tag">Random Forest</span>
-            </div>
-            <div class="project-divider"></div>
-            <div class="project-desc">
-              <ul>
-                <li>Classified customer credit scores using three ML algorithms — Logistic Regression, Decision Tree,
-                  and Random Forest — with comparative performance analysis.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- Netflix Recommendation -->
-        <article class="project-card reveal reveal-delay-5" aria-label="Netflix Recommendation System Project">
-          <div class="project-card-header card-header-mint"></div>
-          <div class="project-card-body">
-            <div class="project-card-top">
-              <h2 class="project-name">Netflix Recommendation System</h2>
-              <div class="project-links">
-                <a href="#" class="project-link-btn" id="netflix-github" target="_blank" rel="noopener noreferrer"
-                  aria-label="Netflix Recommendation GitHub" title="GitHub">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">SVD</span>
-              <span class="tag">Collaborative Filtering</span>
-              <span class="tag">Pandas</span>
-            </div>
-            <div class="project-divider"></div>
-            <div class="project-desc">
-              <ul>
-                <li>Collaborative filtering recommendation engine using Singular Value Decomposition (SVD) on the
-                  Netflix dataset to surface personalized movie suggestions.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
+  <section id="projects" aria-labelledby="work-title">
+    <div class="projects-head">
+      <h2 class="section-title-pill reveal" id="work-title">Projects</h2>
+      <div id="filters" role="group" aria-label="Filter projects" hidden>
+        <button data-filter="all" aria-pressed="true">All <span>6</span></button>
+        <button data-filter="fintech" aria-pressed="false">Fintech</button>
+        <button data-filter="ml" aria-pressed="false">AI / ML</button>
+        <button data-filter="web" aria-pressed="false">Web apps</button>
       </div>
+      <span role="status" id="filter-status" class="sr-only"></span>
+    </div>
+    <div class="projects-grid">
+      <article id="loan" data-tags="fintech ml" class="project-card reveal" aria-labelledby="loan-title">
+        <div class="project-stripe">
+          <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2H16L20 6V22H5ZM9 7H14M9 11H15M9 16L11 18L16 14" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          Lending<span>01</span>
+        </div>
+        <div class="project-body">
+          <h3 id="loan-title">Loan Eligibility Engine</h3>
+          <p class="description">Which loans match a borrower’s profile? I built a three-stage engine that checks eligibility before an AI model recommends options.</p>
+          <p class="tools">FastAPI · PostgreSQL · Docker · n8n</p>
+          <details><summary>How it works</summary><p>SQL narrows the list, then explicit rules remove ineligible products. The model only sees the shortlist. I automated data collection with n8n and Crawl4AI, cached recommendations and deployed four containers on AWS EC2.</p></details>
+          <div class="repo-links">
+            <a href="https://github.com/darshanpakhale250-gif/loan-eligibility-engine" id="loan-github" target="_blank" rel="noopener noreferrer" aria-label="Loan Eligibility Engine GitHub repository">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+      <article id="graphsentinel" data-tags="fintech ml web" class="project-card reveal" aria-labelledby="graphsentinel-title">
+        <div class="project-stripe">
+          <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6L16 6M6 8L11 17M18 8L13 17M8 6a2.5 2.5 0 1 0-5 0a2.5 2.5 0 1 0 5 0M21 6a2.5 2.5 0 1 0-5 0a2.5 2.5 0 1 0 5 0M14.5 19a2.5 2.5 0 1 0-5 0a2.5 2.5 0 1 0 5 0" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          3rd · IIIT Pune Hackathon<span>02</span>
+        </div>
+        <div class="project-body">
+          <h3 id="graphsentinel-title">GraphSentinel</h3>
+          <p class="description">A single transfer can look ordinary. Our team built a dashboard that shows how accounts are connected so investigators can spot coordinated fraud.</p>
+          <p class="tools">Python · GNNs · FastAPI · React</p>
+          <details><summary>How it works</summary><p>I worked with Rahul Kate on the graph attention model for our 24-hour hackathon project. The app runs inference in the background, updates the dashboard and generates suspicious activity reports for review.</p></details>
+          <div class="repo-links">
+            <a href="https://github.com/rahulkate173/Webapp-graphSentinel" id="graphsentinel-github" target="_blank" rel="noopener noreferrer" aria-label="GraphSentinel GitHub repository">GitHub ↗</a><a class="demo" id="graphsentinel-live" target="_blank" rel="noopener noreferrer" href="https://webapp-graph-sentinel.vercel.app/" aria-label="GraphSentinel live demo">Live demo ↗</a>
+          </div>
+        </div>
+      </article>
+      <article id="sutra" data-tags="ml web" class="project-card reveal" aria-labelledby="sutra-title">
+        <div class="project-stripe">
+          <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20Q8 17 2 18V4Q7 3 12 6Q17 3 22 4V18Q16 17 12 20V6" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          Knowledge search<span>03</span>
+        </div>
+        <div class="project-body">
+          <h3 id="sutra-title">Sutra</h3>
+          <p class="description">I built a workspace that connects saved notes in a graph and lets you ask questions about them in everyday language.</p>
+          <p class="tools">Next.js · MongoDB · RAG</p>
+          <details><summary>How it works</summary><p>A browser extension captures material while you read. The search pipeline retrieves relevant passages from saved content and supplies them to the language model when you ask a question.</p></details>
+          <div class="repo-links">
+            <a href="https://github.com/Darshan-01-DS/sutra" id="sutra-github" target="_blank" rel="noopener noreferrer" aria-label="Sutra GitHub repository">GitHub ↗</a><a class="demo" id="sutra-live" target="_blank" rel="noopener noreferrer" href="https://sutra-three.vercel.app/" aria-label="Sutra live demo">Live demo ↗</a>
+          </div>
+        </div>
+      </article>
+      <article id="scholararth" data-tags="web" class="project-card reveal" aria-labelledby="scholararth-title">
+        <div class="project-stripe">
+          <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9L12 4L22 9L12 14ZM6 12V17Q12 22 18 17V12M22 9V16" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          Education<span>04</span>
+        </div>
+        <div class="project-body">
+          <h3 id="scholararth-title">ScholarArth</h3>
+          <p class="description">An Indian scholarship finder that collects scattered listings and matches opportunities to a student’s profile.</p>
+          <p class="tools">Next.js · Supabase · Firecrawl</p>
+          <details><summary>How it works</summary><p>I worked on authentication, saving student data and integrating external services. Firecrawl collects scholarship listings and PostgreSQL stores information for matching.</p></details>
+          <div class="repo-links">
+            <a href="https://github.com/Darshan-01-DS/darshan" id="scholararth-github" target="_blank" rel="noopener noreferrer" aria-label="ScholarArth GitHub repository">Source ↗</a>
+          </div>
+        </div>
+      </article>
+      <article id="credit" data-tags="fintech ml" class="project-card reveal" aria-labelledby="credit-title">
+        <div class="project-stripe">
+          <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3V21H22M8 16V11M13 16V6M18 16V8" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          Classification<span>05</span>
+        </div>
+        <div class="project-body">
+          <h3 id="credit-title">Credit Score Prediction</h3>
+          <p class="description">I compared three ways to predict a credit score category from financial data.</p>
+          <p class="tools">Python · Pandas · Scikit-learn</p>
+          <details><summary>How it works</summary><p>I cleaned customer records and encoded features before comparing logistic regression, decision trees and random forests on the same classification task.</p></details>
+          <div class="repo-links">
+            <a href="https://github.com/darshanpakhale250-gif/credit-score-prediction" id="credit-github" target="_blank" rel="noopener noreferrer" aria-label="Credit Score Prediction GitHub repository">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+      <article id="netflix" data-tags="ml" class="project-card reveal" aria-labelledby="netflix-title">
+        <div class="project-stripe">
+          <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4H22V20H2ZM10 8L16 12L10 16Z" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          Recommendations<span>06</span>
+        </div>
+        <div class="project-body">
+          <h3 id="netflix-title">Netflix Recommendations</h3>
+          <p class="description">I used movie ratings to predict which films a viewer might like, based on patterns in other viewers’ choices.</p>
+          <p class="tools">Python · Surprise · SVD</p>
+          <details><summary>How it works</summary><p>I explored the Netflix ratings dataset and used singular value decomposition for collaborative filtering. The model estimates missing ratings to surface personalised recommendations.</p></details>
+          <div class="repo-links">
+            <a href="https://github.com/darshanpakhale250-gif/Netflix-Movie-Recommendation-System" id="netflix-github" target="_blank" rel="noopener noreferrer" aria-label="Netflix Recommendations GitHub repository">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
-
-  <!-- ============================================================
-       SKILLS SECTION
-  ============================================================ -->
   <section id="skills" aria-label="Technical Skills">
     <div class="skills-inner">
-      <div class="section-title-pill reveal">SKILLS</div>
+      <h2 class="section-title-pill reveal">SKILLS</h2>
 
       <div class="skills-grid">
 
@@ -476,18 +299,21 @@
             <span class="skill-pill">GitHub</span>
             <span class="skill-pill">Google Colab</span>
             <span class="skill-pill">Jupyter</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">AWS EC2</span>
+            <span class="skill-pill">n8n</span>
           </div>
         </div>
 
         <div class="skill-card reveal reveal-delay-1">
           <span class="skill-card-label skill-label-learning">Currently Learning</span>
-          <h3 class="skill-card-title">Frontier &amp; Goals</h3>
+          <h3 class="skill-card-title">Exploring now</h3>
           <div class="skill-pills">
             <span class="skill-pill">Agentic AI</span>
             <span class="skill-pill">LLMs</span>
             <span class="skill-pill">RAG Pipelines</span>
-            <span class="skill-pill">AI Tooling</span>
-            <span class="skill-pill">Finance DS</span>
+            <span class="skill-pill">Product strategy</span>
+            <span class="skill-pill">Financial analytics</span>
           </div>
         </div>
 
@@ -503,7 +329,7 @@
 
       <!-- Left: Timeline -->
       <div class="edu-left">
-        <div class="section-title-pill reveal">EDUCATION</div>
+        <h2 class="section-title-pill reveal">EDUCATION</h2>
 
         <div class="edu-card reveal reveal-delay-1">
           <span class="edu-year-badge">2024 — 2028</span>
@@ -519,8 +345,8 @@
               <span class="stat-value">3rd Year</span>
             </div>
             <div class="edu-stat">
-              <span class="stat-label">Cumulative SGPA</span>
-              <span class="stat-value">9.02 / 10</span>
+              <span class="stat-label">SGPA</span>
+              <span class="stat-value">8.78 / 10</span>
             </div>
           </div>
         </div>
@@ -528,7 +354,7 @@
 
       <!-- Right: Doodle Canvas -->
       <div class="edu-right">
-        <div class="section-title-pill reveal" style="visibility: hidden;">placeholder</div>
+        <div class="section-title-pill reveal" >Scratchpad</div>
         <div class="doodle-card reveal reveal-delay-2" role="region" aria-label="Interactive Doodle Canvas">
           <div class="doodle-toolbar">
             <button class="doodle-tool-btn tool-white active" id="tool-white" title="White chalk"
@@ -539,10 +365,11 @@
               aria-pressed="false"></button>
             <button class="doodle-tool-btn tool-eraser" id="tool-eraser" title="Eraser" aria-label="Eraser tool"
               aria-pressed="false">⌫</button>
+            <button class="doodle-clear-btn" id="doodle-undo" aria-label="Undo last stroke" disabled>Undo</button>
             <button class="doodle-clear-btn" id="doodle-clear" aria-label="Clear Canvas">CLEAR</button>
           </div>
           <canvas id="doodle-canvas" width="500" height="260" aria-label="Doodle canvas — draw here"></canvas>
-          <p class="doodle-hint">✏️ Draw anything here — your chalk board</p>
+          <p class="doodle-hint">Sketch an idea with your mouse, pen or finger.</p>
         </div>
       </div>
 
@@ -554,7 +381,11 @@
   ============================================================ -->
   <section id="extras" aria-label="Certifications and Activities">
     <div class="extras-inner">
-      <div class="section-title-pill reveal">EXTRAS</div>
+      <h2 class="section-title-pill reveal">AWARDS &amp; EXTRAS</h2>
+      <div class="awards">
+        <a href="#graphsentinel"><b>3rd</b><span>IIIT Pune Hackathon<small>GraphSentinel · 24-hour team challenge ↗</small></span></a>
+        <div><b>3rd</b><span>APCOE Project Expo<small>Project showcase</small></span></div>
+      </div>
 
       <div class="extras-grid">
 
@@ -603,8 +434,7 @@
               <div class="accordion-divider"></div>
               <div class="extra-item">
                 <span class="extra-name">Finance Team Member — TEDxPVGCOET</span>
-                <span class="extra-detail">May 2025 – Present · Budgeting, sponsorship tracking &amp; financial
-                  planning; coordinating with external sponsors.</span>
+                <span class="extra-detail">May 2025 · Helped track sponsorships, plan the budget and coordinate with sponsors.</span>
               </div>
               <div class="extra-item">
                 <span class="extra-name">Open Source Contributor — Hacktoberfest 2025</span>
@@ -618,7 +448,7 @@
                 <div class="interests-row">
                   <span class="interest-chip">Agentic AI</span>
                   <span class="interest-chip">LLMs</span>
-                  <span class="interest-chip">Finance DS</span>
+                  <span class="interest-chip">Financial analytics</span>
                   <span class="interest-chip">Rec Systems</span>
                   <span class="interest-chip">Movies</span>
                   <span class="interest-chip">Books</span>
@@ -632,15 +462,14 @@
     </div>
   </section>
 
+  </main>
   <!-- ============================================================
-       MARQUEE STRIP (matching reference)
+       MARQUEE STRIP
   ============================================================ -->
   <div class="marquee-section" aria-hidden="true">
     <div class="marquee-track">
-      <span class="marquee-text">MERN STACK DEVELOPER • AI/ML ENGINEER • PVGCOET PUNE • [MISSION] - TO BUILD COOL THINGS
-        • GRAPHSENTINEL • SUTRA • SCHOLARATH • PYTHON • REACT • NODE.JS • NEXT.JS • MONGODB • FASTAPI •&nbsp;</span>
-      <span class="marquee-text">MERN STACK DEVELOPER • AI/ML ENGINEER • PVGCOET PUNE • [MISSION] - TO BUILD COOL THINGS
-        • GRAPHSENTINEL • SUTRA • SCHOLARATH • PYTHON • REACT • NODE.JS • NEXT.JS • MONGODB • FASTAPI •&nbsp;</span>
+      <span class="marquee-text">LOAN ELIGIBILITY ENGINE ✦ GRAPHSENTINEL ✦ SUTRA ✦ SCHOLARARTH ✦ FINTECH ✦ APPLIED AI ✦ DATA ANALYTICS ✦ PRODUCT STRATEGY ✦&nbsp;</span>
+      <span class="marquee-text">LOAN ELIGIBILITY ENGINE ✦ GRAPHSENTINEL ✦ SUTRA ✦ SCHOLARARTH ✦ FINTECH ✦ APPLIED AI ✦ DATA ANALYTICS ✦ PRODUCT STRATEGY ✦&nbsp;</span>
     </div>
   </div>
 
@@ -650,7 +479,7 @@
   <footer id="footer" aria-label="Footer">
     <div class="footer-inner">
       <p class="footer-name">DARSHAN K. PAKHALE</p>
-      <p class="footer-tagline">Built with ☕, curiosity, and late-night commits</p>
+      <p class="footer-tagline">Interested in working together?</p>
       <div class="footer-socials">
         <a href="mailto:darshanpakhale06@gmail.com" class="footer-social-btn" id="footer-email" aria-label="Email"
           title="Email">
@@ -674,7 +503,7 @@
               d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
           </svg>
         </a>
-        <a href="https://drive.google.com/file/d/16lkWd071LZNb3TXfqXyD3W2gqdjqC1wS/view?usp=sharing" target="_blank"
+        <a href="https://drive.google.com/file/d/1emDZKSeCI3F8bujL_K2pE7l3IRyCpIUK/view?usp=sharing" target="_blank"
           rel="noopener noreferrer" class="footer-social-btn" id="footer-resume" aria-label="Resume" title="Resume">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round">
@@ -686,13 +515,23 @@
           </svg>
         </a>
       </div>
-      <p class="footer-copy">© 2026 Darshan K. Pakhale · darshanpakhale06@gmail.com</p>
+      <p class="footer-copy">© 2026 Darshan K. Pakhale · <a href="mailto:darshanpakhale06@gmail.com">darshanpakhale06@gmail.com</a></p>
     </div>
   </footer>
 
   <!-- ============================================================
        CONTACT MODAL
   ============================================================ -->
+  <dialog id="profile" aria-labelledby="profile-name">
+    <div class="profile-sheet">
+      <button type="button" class="modal-close" id="profile-close" aria-label="Close contact card">✕</button>
+      <img alt="Darshan K. Pakhale" src="public/assets/darshu.svg" loading="lazy" width="1254" height="1254">
+      <h2 id="profile-name">Darshan K. Pakhale</h2>
+      <p>Software &amp; machine learning · Pune</p>
+      <a href="mailto:darshanpakhale06@gmail.com">darshanpakhale06@gmail.com</a>
+      <button type="button" id="profile-copy" class="copy-email" aria-live="polite">Copy email address</button>
+    </div>
+  </dialog>
   <div id="contact-modal" role="dialog" aria-modal="true" aria-label="Contact Darshan" aria-hidden="true">
     <div class="modal-backdrop" id="modal-backdrop"></div>
     <div class="modal-card">
@@ -714,6 +553,7 @@
             <div style="font-size:0.78rem;color:#555;">darshanpakhale06@gmail.com</div>
           </div>
         </a>
+        <button type="button" id="copy-email" class="copy-email" aria-live="polite">Copy email address</button>
         <a href="https://github.com/darshanpakhale250-gif" target="_blank" rel="noopener noreferrer"
           class="modal-link github-link" id="modal-github">
           <span class="modal-link-icon">
@@ -740,7 +580,7 @@
             <div style="font-size:0.78rem;color:#555;">linkedin.com/in/darshan-pakhale-a97b12329/</div>
           </div>
         </a>
-        <a href="https://drive.google.com/file/d/16lkWd071LZNb3TXfqXyD3W2gqdjqC1wS/view?usp=sharing" target="_blank"
+        <a href="https://drive.google.com/file/d/1emDZKSeCI3F8bujL_K2pE7l3IRyCpIUK/view?usp=sharing" target="_blank"
           rel="noopener noreferrer" class="modal-link resume-link" id="modal-resume">
           <span class="modal-link-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -753,7 +593,7 @@
             </svg>
           </span>
           <div>
-            <div style="font-weight:700;">Resume</div>
+            <div style="font-weight:700;">Résumé</div>
             <div style="font-size:0.78rem;color:#555;">View on Google Drive</div>
           </div>
         </a>
