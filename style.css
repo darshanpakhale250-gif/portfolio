@@ -1466,8 +1466,8 @@ body, .intro-card { transition: background-color .35s ease; }
 }
 #filters button span { font: 700 .78rem var(--font-mono); margin-left: 4px; }
 #filters button:hover { background: var(--note); transform: translateY(-2px); }
-#filters [aria-pressed="true"] { background: #15141b; color: white; box-shadow: none; transform: translate(2px,2px); }
-#filters [aria-pressed="true"] span { color: var(--green); }
+#filters button[aria-pressed="true"] { background: #15141b; color: white; box-shadow: none; transform: translate(2px,2px); }
+#filters button[aria-pressed="true"] span { color: var(--green); }
 .project-card[hidden] { display: none; }
 .project-card:target { outline: 4px solid #7353e4; outline-offset: 5px; }
 .project-stripe svg { transition: transform .3s; }
@@ -1480,4 +1480,14 @@ details[open] p { animation: enter .25s ease; }
 }
 @media(max-width: 405px) {
   #filters:not([hidden]) { display: grid; width: 100%; grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 355px) {
+  .hero-buttons { flex-direction: column; }
+  .hero-buttons .btn { font-size: .78rem; padding-inline: 14px; }
+  .hero-left { padding-inline: 14px; column-gap: 12px; }
+  .hero-role-tag { font-size: .59rem; }
+  .nav-inner { padding-inline: 9px; gap: 6px; }
+  .nav-brand { font-size: .95rem; }
+  .intro-greeting { font-size: 1.8rem; }
+  .terminal-title { font-size: .53rem; }
 }
