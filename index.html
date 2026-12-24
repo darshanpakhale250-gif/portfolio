@@ -142,10 +142,11 @@
         </div>
         <div class="project-body">
           <h3 id="loan-title">Loan Eligibility Engine</h3>
-          <p class="description">Which loans match a borrower’s profile? I built a three-stage engine that checks eligibility before an AI model recommends options.</p>
+          <p class="description">I built a loan matching engine on AWS. Run 12 sample profiles and follow each step in n8n, from eligibility checks to simulated emails.</p>
           <p class="tools">FastAPI · PostgreSQL · Docker · n8n</p>
           <details><summary>How it works</summary><p>SQL narrows the list, then explicit rules remove ineligible products. The model only sees the shortlist. I automated data collection with n8n and Crawl4AI, cached recommendations and deployed four containers on AWS EC2.</p></details>
           <div class="repo-links">
+            <a class="demo" href="https://13.201.125.19/#workflows" id="loan-demo" target="_blank" rel="noopener noreferrer" aria-label="Open the Loan Eligibility Engine live demo and n8n workflows">Live demo ↗</a>
             <a href="https://github.com/darshanpakhale250-gif/loan-eligibility-engine" id="loan-github" target="_blank" rel="noopener noreferrer" aria-label="Loan Eligibility Engine GitHub repository">GitHub ↗</a>
           </div>
         </div>
